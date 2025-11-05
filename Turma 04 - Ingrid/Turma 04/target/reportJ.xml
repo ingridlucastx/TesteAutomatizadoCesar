@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="43.04" tests="4" skipped="0" failures="2" errors="0" timestamp="2025-11-01T14:24:20.491118Z">
+<testcase classname="Pokemon" name="01 - Acessar lista de Atacantes - #1.1" time="4">
+<failure type="java.lang.AssertionError" message="Tipo inexistente: terrestre">
+<![CDATA[java.lang.AssertionError: Tipo inexistente: terrestre
+	at org.junit.Assert.fail(Assert.java:89)
+	at pages.TelaPrincipalPage.clicarMenuAtacantes(TelaPrincipalPage.java:37)
+	at steps.PokemonSteps.eu_acessar_a_tela_de_melhores_atacantes(PokemonSteps.java:45)
+	at ✽.eu acessar a tela de melhores atacantes do tipo "terrestre"(file:///Users/thiagojesussantosdemendonca/Documents/Thiago/Fast2025-AutoWeb/Turma%2004/src/test/resources/features/Pokemon.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Dado que eu acesse a página do Pokemon......................................passed
+Quando eu acessar a tela de melhores atacantes do tipo "terrestre"..........failed
+Então o título deve ser "Melhores Atacantes do tipo Voador em Pokémon GO"...skipped
+E o usuário deve ser encaminhado para uma nova url "flying".................skipped
+E o ícone de pokemon "terrestre" deve aparecer..............................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Pokemon" name="01 - Acessar lista de Atacantes - #1.2" time="17.093">
+<system-out><![CDATA[
+Dado que eu acesse a página do Pokemon......................................passed
+Quando eu acessar a tela de melhores atacantes do tipo "fantasma"...........passed
+Então o título deve ser "Melhores Atacantes do tipo Fantasma em Pokémon GO".passed
+E o usuário deve ser encaminhado para uma nova url "ghost"..................passed
+E o ícone de pokemon "fantasma" deve aparecer...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Pokemon" name="02 - Pesquisar Pokemon - #1.1" time="14.659">
+<failure type="org.junit.ComparisonFailure" message="expected:&lt;Trovoada[]&gt; but was:&lt;Trovoada[ de Choques]&gt;">
+<![CDATA[org.junit.ComparisonFailure: expected:<Trovoada[]> but was:<Trovoada[ de Choques]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at steps.PokemonSteps.osMovimentosDoPokemonSerãoApresentados(PokemonSteps.java:91)
+	at ✽.os movimentos do pokemon serão apresentados(file:///Users/thiagojesussantosdemendonca/Documents/Thiago/Fast2025-AutoWeb/Turma%2004/src/test/resources/features/Pokemon.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Dado que eu acesse a página do Pokemon......................................passed
+Quando pesquisar "Pikachu"..................................................passed
+Então os movimentos do pokemon serão apresentados...........................failed
+]]></system-out>
+</testcase>
+<testcase classname="Pokemon" name="02 - Pesquisar Pokemon - #1.2" time="7.11">
+<system-out><![CDATA[
+Dado que eu acesse a página do Pokemon......................................passed
+Quando pesquisar "Charmander"...............................................passed
+Então os movimentos do pokemon serão apresentados...........................passed
+]]></system-out>
+</testcase>
+</testsuite>
